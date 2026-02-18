@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>毛小青 | 直播运营魔法师 ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Sans:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 语言切换器 -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎯</span>
+                <span class="logo-text">Sunny</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active" data-i18n="nav.home">首页</a></li>
+                <li><a href="#about" data-i18n="nav.about">关于我</a></li>
+                <li><a href="#achievements" data-i18n="nav.achievements">战绩</a></li>
+                <li><a href="#timeline" data-i18n="nav.journey">成长路</a></li>
+                <li><a href="#fun-facts" data-i18n="nav.funfacts">趣闻</a></li>
+                <li><a href="#gallery" data-i18n="nav.gallery">瞬间</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">联系我</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-1">📱</div>
+                <div class="shape shape-2">🎬</div>
+                <div class="shape shape-3">📊</div>
+                <div class="shape shape-4">🚀</div>
+                <div class="shape shape-5">💡</div>
+                <div class="shape shape-6">🎉</div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-profile">
+                <div class="profile-image">
+                    <img src="avatar.png" alt="Sunny">
+                    <div class="profile-ring"></div>
+                </div>
+            </div>
+            <div class="hero-badge">
+                <span class="badge-icon">🏆</span>
+                <span data-i18n="hero.badge">直播运营总监 · 8年互联网老兵</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-i18n="hero.greeting">你好，我是</span>
+                <span class="title-name">Sunny</span>
+                <span class="title-wave">👋</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+                从0到1搭建直播帝国 · 带领50人团队创造<span class="highlight">3000万+</span>月GMV
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="8">0</span>
+                    <span class="stat-label" data-i18n="stats.years">年经验</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label" data-i18n="stats.team">人团队</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3000">0</span>
+                    <span class="stat-suffix">万+</span>
+                    <span class="stat-label" data-i18n="stats.gmv">月GMV</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="700">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label" data-i18n="stats.growth">增长峰值</span>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#about" class="btn btn-primary">
+                    <span data-i18n="hero.cta.more">了解更多</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span data-i18n="hero.cta.contact">联系我</span>
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span data-i18n="hero.scroll">向下滚动</span>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title" data-i18n="about.title">关于我 <span class="emoji">💁‍♀️</span></h2>
+                <p class="section-desc" data-i18n="about.desc">一个相信"数据会说话，但人更要有温度"的直播运营人</p>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="card-icon">🎭</div>
+                    <h3 data-i18n="about.card1.title">多面手</h3>
+                    <p data-i18n="about.card1.desc">从主播、场控、运营、客服到短视频、投手，我跑通过直播间的每一个环节。这让我理解每个岗位的真实痛点，也让我成为一个真正懂业务的操盘手。</p>
+                </div>
+                <div class="about-card featured">
+                    <div class="card-icon">🚀</div>
+                    <h3 data-i18n="about.card2.title">从0到1专家</h3>
+                    <p data-i18n="about.card2.desc">擅长搭建团队和体系，曾亲手搭建多个全国第一直播间，每个直播间都做到类目前三。从一个人到50人团队，从0到3000万月GMV。</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🤝</div>
+                    <h3 data-i18n="about.card3.title">团队粘合剂</h3>
+                    <p data-i18n="about.card3.desc">从基层到总监，我和各个层级的人都能愉快合作。团队说我像"充电宝"，总能给大家能量。现在我在蒙特利尔，期待与志同道合的伙伴合作！</p>
+                </div>
+            </div>
+            <div class="about-quote">
+                <div class="quote-mark">"</div>
+                <p class="quote-text" data-i18n="about.quote">直播不只是卖货，更是一场与观众的对话。数据是冰冷的，但背后的每一个点击都是一个真实的人。</p>
+                <span class="quote-author" data-i18n="about.quoteAuthor">— 毛小青的工作哲学</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 战绩展示 -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title" data-i18n="achievements.title">战绩墙 <span class="emoji">🏆</span></h2>
+                <p class="section-desc" data-i18n="achievements.desc">数字背后的故事，每一个都是熬夜和勇气的味道</p>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card large">
+                    <div class="card-bg">📈</div>
+                    <div class="card-content">
+                        <span class="achievement-number">3000万+</span>
+                        <span class="achievement-label" data-i18n="achievements.card1.label">单月GMV峰值</span>
+                        <span class="achievement-desc" data-i18n="achievements.card1.desc">抖音行业带货排行榜第一</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="card-bg">🥇</div>
+                    <div class="card-content">
+                        <span class="achievement-number" data-i18n="achievements.card2.number">全国第一</span>
+                        <span class="achievement-label" data-i18n="achievements.card2.label">直播间排名</span>
+                        <span class="achievement-desc" data-i18n="achievements.card2.desc">从0搭建的品牌直播间</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="card-bg">📊</div>
+                    <div class="card-content">
+                        <span class="achievement-number">700%</span>
+                        <span class="achievement-label" data-i18n="achievements.card3.label">同比增长</span>
+                        <span class="achievement-desc" data-i18n="achievements.card3.desc">2023年上半年战绩</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="card-bg">👥</div>
+                    <div class="card-content">
+                        <span class="achievement-number">50人</span>
+                        <span class="achievement-label" data-i18n="achievements.card4.label">团队规模</span>
+                        <span class="achievement-desc" data-i18n="achievements.card4.desc">从1个人到50人团队</span>
+                    </div>
+                </div>
+                <div class="achievement-card wide">
+                    <div class="card-bg">🎯</div>
+                    <div class="card-content">
+                        <span class="achievement-number" data-i18n="achievements.card5.number">单场300万+</span>
+                        <span class="achievement-label" data-i18n="achievements.card5.label">直播GMV</span>
+                        <span class="achievement-desc" data-i18n="achievements.card5.desc">单日GMV突破1000万，短视频/千川引流数据均高于同行</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成长时间线 -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Journey</span>
+                <h2 class="section-title" data-i18n="timeline.title">成长路 <span class="emoji">🛤️</span></h2>
+                <p class="section-desc" data-i18n="timeline.desc">从发传单到直播运营总监，这条路我走了8年</p>
+            </div>
+            <div class="timeline">
+                <!-- 大学兼职时期 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span>💪</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2013 - 2017</span>
+                        <h3 data-i18n="timeline.item1.title">大学时期 · 百折不挠的打工女王</h3>
+                        <p data-i18n="timeline.item1.desc">中国计量大学市场营销专业。大学期间为了锻炼自己，做过发传单、电话销售、收银员、售货员...几乎所有能想到的兼职我都做过。最骄傲的是做房产销售，入职仅2个月就成为<span class="highlight-text">门店销冠</span>！这段经历让我明白：只要肯拼，没有做不到的事。</p>
+                        <div class="timeline-tags">
+                            <span class="tag" data-i18n="timeline.item1.tag1">奖学金</span>
+                            <span class="tag" data-i18n="timeline.item1.tag2">房产销冠</span>
+                            <span class="tag" data-i18n="timeline.item1.tag3">浙江省竞赛获奖</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 银泰百货 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span>🌱</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2017.04 - 2018.06</span>
+                        <h3 data-i18n="timeline.item2.title">银泰百货 · 运营助理</h3>
+                        <p data-i18n="timeline.item2.desc">从现场的日常管理起步，到辅助品牌实现销售突破，再到初探新零售的蓝海，晋升为项目负责人。那时候还不知道，这次线上业务的勇敢探索，这会改变我的职业轨迹。</p>
+                        <div class="timeline-tags">
+                            <span class="tag" data-i18n="timeline.item2.tag1">卖场运营</span>
+                            <span class="tag" data-i18n="timeline.item2.tag2">微信运营</span>
+                            <span class="tag" data-i18n="timeline.item2.tag3">新零售探索</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 百诚集团 社群运营 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span>👥</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2018.07 - 2019.11</span>
+                        <h3 data-i18n="timeline.item3.title">百诚集团 · 社群运营负责人</h3>
+                        <p data-i18n="timeline.item3.desc">开始玩社群，学习如何让用户"上瘾"。策划线上线下活动，看着社群从几十人涨到几万人，那种成就感至今难忘。</p>
+                        <div class="timeline-tags">
+                            <span class="tag" data-i18n="timeline.item3.tag1">社群运营</span>
+                            <span class="tag" data-i18n="timeline.item3.tag2">用户增长</span>
+                            <span class="tag" data-i18n="timeline.item3.tag3">活动策划</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 百诚集团 直播运营经理 - 第一段 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span>🎬</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2019.11 - 2021.06</span>
+                        <h3 data-i18n="timeline.item4.title">百诚集团 · 直播运营经理</h3>
+                        <p data-i18n="timeline.item4.desc">公司开拓新项目，<span class="highlight-text">0-1搭建</span>天猫直播团队！公司没人懂直播，我一个人扛下了所有，白天当主播，凌晨还在盯数据，做复盘。曾经在2天内完成100个种草视频！那段时间每天睡6小时，但看着直播间从0人到场观过万，类目排名冲进<span class="highlight-text">前三</span>，一切都值了！</p>
+                        <div class="timeline-tags">
+                            <span class="tag" data-i18n="timeline.item4.tag1">天猫直播</span>
+                            <span class="tag" data-i18n="timeline.item4.tag2">全能选手</span>
+                            <span class="tag" data-i18n="timeline.item4.tag3">类目第一</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 百诚集团 直播运营总监 - 第一段 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot">
+                        <span>🔥</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021.07 - 2022</span>
+                        <h3 data-i18n="timeline.item5.title">百诚集团 · 直播运营总监（上）</h3>
+                        <p data-i18n="timeline.item5.desc">天猫直播已经做到类目前三，团队也稳定了。但我做了一个让所有人惊讶的决定：<span class="highlight-text">转战抖音，从头再来</span>！很多人不理解，但我觉得，舒适区待久了会生锈。于是再次从0开始，学习抖音算法、研究短视频、摸索千川投放...一人包揽主播、场控、运营、客服、短视频、投手等岗位，又一次的<span class="highlight-text">艰难起步</span>。</p>
+                        <div class="timeline-tags">
+                            <span class="tag" data-i18n="timeline.item5.tag1">转战抖音</span>
+                            <span class="tag" data-i18n="timeline.item5.tag2">二次创业</span>
+                            <span class="tag" data-i18n="timeline.item5.tag3">勇气可嘉</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 百诚集团 直播运营总监 - 第二段 -->
+                <div class="timeline-item highlight">
+                    <div class="timeline-dot">
+                        <span>👑</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 - 2023</span>
+                        <h3 data-i18n="timeline.item6.title">百诚集团 · 直播运营总监（下）</h3>
+                        <p data-i18n="timeline.item6.desc">抖音直播间终于起飞了！带领50人团队，单月GMV破3000万，成为品牌<span class="highlight-text">全国第一</span>直播间。2023年上半年销售同比增长<span class="highlight-text">700%</span>，参与公司利润分红！两次从0到1，两次全国第一，证明了：勇气+坚持=无限可能。</p>
+                        <div class="timeline-tags">
+                            <span class="tag highlight" data-i18n="timeline.item6.tag1">50人团队</span>
+                            <span class="tag highlight" data-i18n="timeline.item6.tag2">利润分红</span>
+                            <span class="tag highlight" data-i18n="timeline.item6.tag3">全国第一</span>
+                            <span class="tag highlight" data-i18n="timeline.item6.tag4">700%增长</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 浙江大学 工商管理研修班 -->
+                <div class="timeline-item new-chapter">
+                    <div class="timeline-dot">
+                        <span>🎓</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023.07 - 2024.12</span>
+                        <h3 data-i18n="timeline.item7.title">浙江大学 · 工商管理研修班</h3>
+                        <p data-i18n="timeline.item7.desc">在拿了几十全国第一、站上3000万GMV的山顶时，我再次听到了内心那个'不安分'的声音。实战的子弹已经打得够多了，但我开始思考：在瞬息万变的市场里，如何让'偶然的成功'变成'必然的增长'？于是，我带着满身的硝烟味走进了浙大的课堂。这一年半里，我不再是直播间里那个紧盯数据的指挥官，而是一个如饥似渴的求学者。</p>
+                        <div class="timeline-tags">
+                            <span class="tag" data-i18n="timeline.item7.tag1">浙江大学</span>
+                            <span class="tag" data-i18n="timeline.item7.tag2">工商管理</span>
+                            <span class="tag" data-i18n="timeline.item7.tag3">持续学习</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 加拿大新篇章 -->
+                <div class="timeline-item new-chapter">
+                    <div class="timeline-dot">
+                        <span>✈️</span>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025.07</span>
+                        <h3 data-i18n="timeline.item8.title">新篇章 · 加拿大蒙特利尔</h3>
+                        <p data-i18n="timeline.item8.desc">2025年7月，我做出了人生中最疯狂的决定：抛弃一切，离开中国，来到加拿大蒙特利尔。8年的积累，50人的团队，3000万的月GMV...<span class="highlight-text">一切归零，重新开始</span>。很多人说我疯了，但我觉得，人生只有一次，我想看看自己的极限在哪里。蒙特利尔，我来了！</p>
+                        <div class="timeline-tags">
+                            <span class="tag" data-i18n="timeline.item8.tag1">加拿大</span>
+                            <span class="tag" data-i18n="timeline.item8.tag2">新开始</span>
+                            <span class="tag" data-i18n="timeline.item8.tag3">寻找机会</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+                        <div class="timeline-tags">
+                            <span class="tag highlight" data-i18n="timeline.item7.tag1">新的开始</span>
+                            <span class="tag highlight" data-i18n="timeline.item7.tag2">寻找合作</span>
+                            <span class="tag highlight" data-i18n="timeline.item7.tag3">蒙特利尔</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 有趣的事实 -->
+    <section id="fun-facts" class="fun-facts">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fun Facts</span>
+                <h2 class="section-title" data-i18n="funfacts.title">你不知道的事 <span class="emoji">🤫</span></h2>
+                <p class="section-desc" data-i18n="funfacts.desc">工作之外，我也是一个有趣的人（至少我是这么认为的）</p>
+            </div>
+            <div class="fun-facts-grid">
+                <div class="fun-fact-card">
+                    <div class="fact-icon">🎤</div>
+                    <h3 data-i18n="funfacts.card1.title">隐藏的主播魂</h3>
+                    <p data-i18n="funfacts.card1.desc">虽然现在是幕后操盘手，但我曾经也是能对着镜头侃侃而谈9小时不停歇的人。现在看到镜头还是会手痒，说不定哪天就在蒙特利尔开直播了！</p>
+                </div>
+                <div class="fun-fact-card">
+                    <div class="fact-icon">📚</div>
+                    <h3 data-i18n="funfacts.card2.title">伪学霸的自我修养</h3>
+                    <p data-i18n="funfacts.card2.desc">中国计量大学市场营销专业，在校期间拿过几次奖学金，还在浙江省市场营销大赛混了个二等奖。别问我怎么拿的，问就是运气+实力！</p>
+                </div>
+                <div class="fun-fact-card">
+                    <div class="fact-icon">🧩</div>
+                    <h3 data-i18n="funfacts.card3.title">天生的销售玩家</h3>
+                    <p data-i18n="funfacts.card3.desc">对我来说，销售不是一个维持生计的工作，而是一场永不落幕的热爱。我痴迷于从0到1破冰的过程，享受成交瞬间带来的多巴胺。别人看销售是压力，我看销售是征服——那种把好产品卖给对的人带来的成就感，真的很上瘾。</p>
+                </div>
+                <div class="fun-fact-card">
+                    <div class="fact-icon">🎯</div>
+                    <h3 data-i18n="funfacts.card4.title">目标导向型人格</h3>
+                    <p data-i18n="funfacts.card4.desc">给自己定下的目标一定要完成。2023年团队增长700%不是运气，是每天盯着KPI睡觉的执念。来了加拿大，新目标正在酝酿中...</p>
+                </div>
+                <div class="fun-fact-card">
+                    <div class="fact-icon">🌟</div>
+                    <h3 data-i18n="funfacts.card5.title">团队充电宝</h3>
+                    <p data-i18n="funfacts.card5.desc">团队成员说我是"行走的充电宝"，再丧的日子看到我都能满血复活。保持正能量是我的超能力！现在在蒙特利尔，我也要做这里的"充电宝"。</p>
+                </div>
+                <div class="fun-fact-card">
+                    <div class="fact-icon">✈️</div>
+                    <h3 data-i18n="funfacts.card6.title">勇气值MAX</h3>
+                    <p data-i18n="funfacts.card6.desc">30岁抛弃一切来加拿大重新开始，这不是冲动，是深思熟虑后的勇气。人生只有一次，我想看看自己的极限在哪里。蒙特利尔，我来了！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 精彩瞬间 - 照片展示 -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Gallery</span>
+                <h2 class="section-title" data-i18n="gallery.title">精彩瞬间 <span class="emoji">📸</span></h2>
+                <p class="section-desc" data-i18n="gallery.desc">那些值得纪念的时刻，记录着我的成长轨迹</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- 2017年入职银泰百货 - 开启新零售探索之路 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2017年入职银泰百货.jpg" alt="2017年入职银泰百货">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item1.title">2017年入职银泰百货</h4>
+                        <p data-i18n="gallery.item1.desc">开启新零售探索之路，从现场管理到项目负责人</p>
+                    </div>
+                </div>
+                
+                <!-- 入职房产销售 - 2个月成为门店销冠 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/入职房产销售.jpg" alt="入职房产销售">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item2.title">入职房产销售</h4>
+                        <p data-i18n="gallery.item2.desc">2个月成为门店销冠，实力证明一切</p>
+                    </div>
+                </div>
+                
+                <!-- 房产销冠奖励 - 销冠荣誉时刻 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/房产销冠奖励.jpg" alt="房产销冠奖励">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item3.title">房产销冠奖励</h4>
+                        <p data-i18n="gallery.item3.desc">销冠荣誉时刻，努力终有回报</p>
+                    </div>
+                </div>
+                
+                <!-- 2021年内容pk赛获得第一名 - 专业能力获得认可 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2021年内容pk赛获得第一名.jpg" alt="2021年内容pk赛获得第一名">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item4.title">2021年内容PK赛第一名</h4>
+                        <p data-i18n="gallery.item4.desc">专业能力获得认可，内容创作实力展现</p>
+                    </div>
+                </div>
+                
+                <!-- 2021年双十一凌晨2：30打卡 - 奋斗到凌晨的见证 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2021年双十一凌晨2：30打卡.png" alt="2021年双十一凌晨打卡">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item5.title">2021年双十一凌晨2:30打卡</h4>
+                        <p data-i18n="gallery.item5.desc">奋斗到凌晨的见证，电商人的拼搏精神</p>
+                    </div>
+                </div>
+                
+                <!-- 2022年成为品牌优秀代表 - 努力终有回报 -->
+                <div class="gallery-item wide">
+                    <div class="gallery-image">
+                        <img src="images/2022年成为品牌优秀代表.jpg" alt="2022年成为品牌优秀代表">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item6.title">2022年成为品牌优秀代表</h4>
+                        <p data-i18n="gallery.item6.desc">努力终有回报，从运营到品牌代表的蜕变</p>
+                    </div>
+                </div>
+                
+                <!-- 2022年12月疫情期间 作为全国第一出差青岛 - 疫情期间冲在前线 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2022年12月疫情期间 作为全国第一出差青岛.jpg" alt="全国第一出差青岛">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item7.title">2022年全国第一出差青岛</h4>
+                        <p data-i18n="gallery.item7.desc">疫情期间冲在前线，作为品牌优秀代表出差</p>
+                    </div>
+                </div>
+                
+                <!-- 第一个日销破200w - 里程碑时刻 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/第一个日销破200w.png" alt="第一个日销破200万">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item8.title">首个日销破200万</h4>
+                        <p data-i18n="gallery.item8.desc">里程碑时刻，直播间的突破与成长</p>
+                    </div>
+                </div>
+                
+                <!-- 直播在线人数9000+ - 直播间人气巅峰 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/直播在线人数9000+.jpg" alt="直播在线人数9000+">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item9.title">直播在线人数9000+</h4>
+                        <p data-i18n="gallery.item9.desc">直播间人气巅峰，从0到9000+的见证</p>
+                    </div>
+                </div>
+                
+                <!-- 2023年带领团队拜年 - 50人团队的凝聚力 -->
+                <div class="gallery-item wide">
+                    <div class="gallery-image">
+                        <img src="images/2023年带领团队拜年.jpg" alt="带领团队拜年">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item10.title">2023年带领团队拜年</h4>
+                        <p data-i18n="gallery.item10.desc">50人团队的凝聚力，从1个人到50人团队</p>
+                    </div>
+                </div>
+                
+                <!-- 2023年亲手写下双十一目标并超额完成 - 目标导向的最佳证明 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2023年亲手写下双十一目标并超额完成！.jpg" alt="双十一目标">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item11.title">2023年双十一目标超额完成</h4>
+                        <p data-i18n="gallery.item11.desc">亲手写下目标并超额完成，目标导向的最佳证明</p>
+                    </div>
+                </div>
+                
+                <!-- 2023年7月浙大开学 - 从实战派到学术派 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2023年7月浙大开学.jpg" alt="浙大开学">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item12.title">2023年7月浙大开学</h4>
+                        <p data-i18n="gallery.item12.desc">从实战派到学术派，带着硝烟味走进课堂</p>
+                    </div>
+                </div>
+                
+                <!-- 在浙大收获满满的友情 - 学习路上的珍贵友谊 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/在浙大收获满满的友情.jpg" alt="浙大友情">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item13.title">在浙大收获满满的友情</h4>
+                        <p data-i18n="gallery.item13.desc">学习路上的珍贵友谊，与志同道合者同行</p>
+                    </div>
+                </div>
+                
+                <!-- 2024年12月浙大毕业啦 - 一年半学习圆满结束 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2024年12月浙大毕业啦！.jpg" alt="浙大毕业">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item14.title">2024年12月浙大毕业</h4>
+                        <p data-i18n="gallery.item14.desc">一年半学习圆满结束，从指挥官到求学者的蜕变</p>
+                    </div>
+                </div>
+                
+                <!-- 2025年1月拿到浙大毕业证咯 - 新的里程碑 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2025年1月拿到浙大毕业证咯！.jpg" alt="拿到毕业证">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item15.title">2025年拿到浙大毕业证</h4>
+                        <p data-i18n="gallery.item15.desc">新的里程碑，工商管理研修班的圆满收官</p>
+                    </div>
+                </div>
+                
+                <!-- 2025年负责校园直播项目落地 - 将经验带到新领域 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2025年负责校园直播项目落地.jpg" alt="校园直播项目">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item16.title">2025年校园直播项目落地</h4>
+                        <p data-i18n="gallery.item16.desc">将8年直播经验带到校园，开拓新领域</p>
+                    </div>
+                </div>
+                
+                <!-- 2025年7月 来加拿大啦 - 人生新篇章 -->
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="images/2025年7月 来加拿大啦！.jpg" alt="来加拿大">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4 data-i18n="gallery.item17.title">2025年7月来加拿大</h4>
+                        <p data-i18n="gallery.item17.desc">人生新篇章，一切归零重新开始，开启蒙特利尔新生活</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能展示 -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Skills</span>
+                <h2 class="section-title" data-i18n="skills.title">技能树 <span class="emoji">🌳</span></h2>
+                <p class="section-desc" data-i18n="skills.desc">8年修炼，点亮的技能点</p>
+            </div>
+            <div class="skills-content">
+                <div class="skill-category">
+                    <h3><i class="fas fa-chart-line"></i> <span data-i18n="skills.cat1.title">运营技能</span></h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.cat1.skill1">直播运营</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.cat1.skill2">数据分析</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.cat1.skill3">选品策划</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.cat1.skill4">社群运营</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-users"></i> <span data-i18n="skills.cat2.title">管理能力</span></h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.cat2.skill1">团队搭建</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.cat2.skill2">人员培训</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.cat2.skill3">跨部门协作</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="skills.cat2.skill4">KPI管理</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 93%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> <span data-i18n="skills.cat3.title">平台工具</span></h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag expert">抖音直播</span>
+                        <span class="skill-tag expert">天猫直播</span>
+                        <span class="skill-tag expert">千川投放</span>
+                        <span class="skill-tag proficient" data-i18n="skills.cat3.tag1">短视频运营</span>
+                        <span class="skill-tag proficient" data-i18n="skills.cat3.tag2">微信生态</span>
+                        <span class="skill-tag proficient" data-i18n="skills.cat3.tag3">数据分析工具</span>
+                        <span class="skill-tag familiar" data-i18n="skills.cat3.tag4">淘宝运营</span>
+                        <span class="skill-tag familiar" data-i18n="skills.cat3.tag5">社群工具</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title" data-i18n="contact.title">联系我 <span class="emoji">📬</span></h2>
+                <p class="section-desc" data-i18n="contact.desc">有好项目？想合作？或者只是想聊聊直播？随时欢迎！</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="label" data-i18n="contact.phone.label">电话</span>
+                            <span class="value">1-438-492-8572</span>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="label" data-i18n="contact.email.label">邮箱</span>
+                            <span class="value">1427485472@qq.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-weixin"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="label" data-i18n="contact.wechat.label">微信</span>
+                            <span class="value">15957190854</span>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="label" data-i18n="contact.location.label">位置</span>
+                            <span class="value" data-i18n="contact.location.value">加拿大蒙特利尔</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <h3 data-i18n="contact.cta.title">期待与你合作！🤝</h3>
+                    <p data-i18n="contact.cta.desc">我在蒙特利尔，带着8年的直播运营经验，正在寻找志同道合的合作伙伴。无论是直播运营咨询、团队搭建指导，还是一起创业，我都很乐意分享我的经验，也期待与你一起在这片新天地创造奇迹！</p>
+                    <div class="cta-buttons">
+                        <a href="tel:1-438-492-8572" class="btn btn-primary">
+                            <i class="fas fa-phone"></i>
+                            <span data-i18n="contact.cta.call">直接拨打</span>
+                        </a>
+                        <a href="mailto:1427485472@qq.com" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i>
+                            <span data-i18n="contact.cta.email">发送邮件</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🎯</span>
+                    <span class="brand-name">Sunny</span>
+                    <p data-i18n="footer.slogan">直播运营魔法师 ✨</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero" data-i18n="nav.home">首页</a>
+                    <a href="#about" data-i18n="nav.about">关于我</a>
+                    <a href="#achievements" data-i18n="nav.achievements">战绩</a>
+                    <a href="#timeline" data-i18n="nav.journey">成长路</a>
+                    <a href="#gallery" data-i18n="nav.gallery">瞬间</a>
+                    <a href="#contact" data-i18n="nav.contact">联系我</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" title="微信">
+                        <i class="fab fa-weixin"></i>
+                    </a>
+                    <a href="#" class="social-link" title="电话">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="#" class="social-link" title="邮箱">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; 2024 毛小青. All rights reserved. | 用 ❤️ 和勇气制作</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
